@@ -1,23 +1,34 @@
 ---
-title: First launch
-description: What to do the first time you open FireClient. Choose offline or online mode, install a version and open the in-game menu.
-group: Get started
+title: "Your first launch"
+description: "Add an account, create a Minecraft instance and use FireClient Play to launch and inspect game output."
+group: "Get started"
 order: 6
 ---
-## 1. Choose how to play
+## 1. Add an account
 
-You do not have to sign in. Pick **Offline Mode** to play singleplayer or on offline-mode servers with no account. Pick **Online Mode** to sign in with Microsoft. Details are on the [accounts page](accounts.md).
+Open **Accounts**. Use Microsoft sign-in for a Minecraft Java Edition account, or add an offline profile for supported local play. Offline profiles cannot authenticate to online-mode servers. See [Accounts](accounts.md).
 
-## 2. Pick a version
+## 2. Create an instance
 
-Open the **Versions** page and choose Minecraft 1.21.1 with Fabric. The launcher installs the game and the Java runtime for you. A live console shows progress and any errors.
+Open **Instances**, choose a Minecraft version and select a loader. Vanilla is a useful baseline. Choose Fabric or Forge when you want compatible mods, including a matching FireClient in-game build.
 
-## 3. Launch
+![FireClient Instances page with separate Minecraft installations](assets/screenshots/instances.webp)
 
-Press **Launch** on the Home page. When the game opens you will see the FireClient title screen.
+The launcher downloads the required game files and Java runtime. Let the installation finish before launching.
 
-## 4. Open the menu
+## 3. Open Play
 
-Press <kbd>Right Shift</kbd> in a world, or use the **FireClient Menu** button on the title screen. See [Set up the HUD](hud.md) for the rest.
+Select your instance and press **Launch**. The Play workspace shows progress and the game output. If launch stops, keep the final error message and continue to [Troubleshooting](troubleshooting.md).
 
-> **Tip:** The in-game menu only exists for Minecraft 1.21.1 on Fabric. Other versions start fine but do not have it. See [Versions, profiles and Java](versions-profiles.md).
+![FireClient Play controls and live game output](assets/screenshots/play.webp)
+
+## 4. Check the in-game features
+
+With a compatible FireClient mod installed, use its menu button on the title screen or its assigned keybind in game. The default menu key is **Right Shift**. Vanilla and unsupported loader/version combinations do not provide the FireClient menu.
+
+## 5. Make it yours
+
+- [Install mods](mods.md) for the selected version and loader.
+- [Choose resource packs or shaders](resource-packs-shaders.md).
+- [Explore skins and capes](skins.md).
+- [Arrange the HUD](hud.md).

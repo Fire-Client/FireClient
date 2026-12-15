@@ -1,34 +1,50 @@
 ---
-title: Launcher tour
-description: A tour of every page in the FireClient launcher, from Home and Versions to Worlds, Servers, Screenshots, Accounts and Skins.
-group: Launcher
+title: "Explore the launcher"
+description: "A visual guide to FireClient Play, Instances, Content, Cosmetics, local server hosting and settings."
+group: "Launcher"
 order: 7
 ---
-The launcher has one sidebar. Each page does one job.
+## Play: know what the game is doing
 
-| Page | What it does |
-|---|---|
-| Home | Shows your account, version, loader and memory. Has quick links and the Discord member count. |
-| Versions | Installs Minecraft versions and their Java runtime. |
-| Mods | Searches Modrinth, installs packs and manages installed mods. |
-| Resource Packs | Lists and manages your resource packs. |
-| Shaders | Lists and manages shader packs. |
-| Worlds | Lists local worlds with icon, last-saved date and size. |
-| Servers | Saves servers you play on. You can star up to 10 and they show on Home. |
-| Host Server | Runs and manages a local Paper server. |
-| Screenshots | Browse the screenshots you took in game. |
-| Accounts | Switch between offline and online accounts. |
-| Skins | Keeps your offline skin. |
-| Performance and Usage | Memory settings and performance mods, plus usage information. |
+Launch the selected instance, follow the progress tracker and inspect live game output. Panel controls let you keep the information you need visible. Windows builds also expose Windows Security status and available verification actions.
 
-## Console
+![Play workspace with launch tracker and console](assets/screenshots/play.webp)
 
-A live console shows install and launch progress, game output and errors as they happen.
+## Instances: keep setups separate
 
-## Folder shortcuts
+Choose your Minecraft version and loader, then keep that setup separate from other mod collections. Use filters and search as your library grows.
 
-Buttons open your instance, mods, screenshots, saves and shaders folders in your file manager.
+![Minecraft instances and loader filters](assets/screenshots/instances.webp)
 
-## Discord Rich Presence
+## Content: discover, install, update
 
-Optional. When on, Discord shows your version and server. It only talks to your local Discord app.
+Browse Modrinth, install compatible mods and manage the installed collection. Resource packs, shaders and modpacks have their own workflows. See [Mods](mods.md) and [Packs and shaders](resource-packs-shaders.md).
+
+![Modrinth discovery inside FireClient](assets/screenshots/mods.webp)
+
+## Cosmetics: preview before playing
+
+The Cosmetics workspace brings together the 3D skin preview, poses, arm model and cape choices. Visibility depends on your account and the installed game integration.
+
+![FireClient 3D cosmetics preview](assets/screenshots/cosmetics.webp)
+
+## Host Server: a workspace for PaperMC
+
+Use the Overview, Console, IP & Domains, Plugins, and World & Settings tabs to manage a local server. Read [Servers and hosting](servers.md) before inviting players.
+
+![Tabbed local PaperMC server workspace](assets/screenshots/hosting.webp)
+
+## Find the right tool
+
+| Workspace | Use it for |
+| --- | --- |
+| Accounts | Microsoft sign-in and offline profiles |
+| Worlds | Browse local saves and use available world actions |
+| Servers | Save connections, check latency and join multiplayer |
+| Screenshots | Find captures from your game sessions |
+| Settings | Language, appearance, memory and update preferences |
+| Performance | Check Java, memory and relevant setup information |
+| Usage | Review playtime and recent activity |
+| Notifications | Review game, download and system events |
+
+Page names can vary slightly by platform and build. Open the selected instance's folder shortcut when you need its actual files.

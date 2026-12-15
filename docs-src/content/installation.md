@@ -1,43 +1,33 @@
 ---
-title: Install FireClient on Windows
-description: Install the FireClient Minecraft launcher on Windows 10 or 11. Requirements, installer steps, the one-line PowerShell install and how to handle the SmartScreen warning.
-group: Get started
+title: "Install on Windows"
+description: "Install FireClient on Windows 10 or 11, verify the download and choose between an installer and a portable package."
+group: "Get started"
 order: 3
-seo_title: "How to Install FireClient (Fire Client) on Windows: 5 Steps"
-keywords: "install FireClient, how to install FireClient, FireClient setup, FireClient SmartScreen"
 ---
-FireClient installs like any other Windows program. It takes a couple of minutes.
+## Before you start
 
-## Requirements
+You need **64-bit Windows 10 or 11**, an internet connection for game downloads, and enough free space for your Minecraft instances. A Microsoft account that owns Minecraft Java Edition is required for authenticated online play.
 
-- Windows 10 or 11, 64-bit
-- A Minecraft Java Edition account if you want to play online. Offline mode needs no account.
-- Minecraft 1.21.1 with Fabric if you want the in-game menu and HUD
+FireClient manages the Java runtime for supported Minecraft versions. Each in-game FireClient feature also needs a matching Fabric or Forge mod build; installing the launcher alone does not add those features to every loader.
 
-You do not need to install Java yourself. The launcher installs the runtime each version needs.
+## Install in five steps
 
-## Install with the installer
+1. Download **FireClient-Setup.exe** from the [official download page](download.md).
+2. [Compare its SHA-256](verify-download.md) with the checksum published for that release.
+3. Run the installer, choose a language and review the installation options and terms.
+4. Open FireClient and add your account under **Accounts**.
+5. Create an **Instance**, select it and launch from **Play**.
 
-1. Download `FireClient-Setup.exe` from the [download page](download.md).
-2. Optional: [check the file hash](verify-download.md).
-3. Run the installer and accept the terms. Allow the Windows prompt if you trust the source.
-4. Open FireClient and pick [offline or online mode](accounts.md).
-5. Launch Minecraft 1.21.1 on Fabric. Press <kbd>Right Shift</kbd> to open the in-game menu.
+The Windows installer uses a per-user installation. Do not grant unexpected administrator access just to launch the app. Network or system-management actions may have separate permission requirements.
 
-## Install without the installer
+## Portable package
 
-Download `FireClient-portable.zip`, unzip it somewhere you control and run the launcher from there.
+Download **FireClient-portable.zip**, extract the entire archive to a folder you control, and run the launcher from that extracted folder. Keep its supporting files beside the executable.
 
-## One-line install
+## If Windows displays a warning
 
-The project also publishes a PowerShell script:
+Check the download source, file hash and the release's signature or verification report. Do not assume a warning is harmless, and do not assume every release has the same signing status. See [Download safety](safety.md).
 
-```powershell
-irm https://raw.githubusercontent.com/untitledinfo/verifed-fireclient/main/scripts/install-windows.ps1 | iex
-```
+## Next
 
-> **Warning:** This runs a script from the internet on your PC. Open the URL in a browser and read it first if you are not sure.
-
-## SmartScreen warning
-
-The installer is not code-signed yet. Windows SmartScreen may warn about a newly published build. This is expected for now, so check the [safety page](safety.md) and compare the hash before you continue.
+Follow [First launch](first-launch.md) for account selection and your first Minecraft instance. If installation fails, use the [troubleshooting guide](troubleshooting.md).

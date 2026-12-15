@@ -1,34 +1,36 @@
 ---
-title: Download FireClient
-description: "Download FireClient (Fire Client) free for Windows, macOS and Linux. Latest version v1.0.10 with the real release date, file list, SHA-256 hashes and install help."
-group: Get started
+title: "Download FireClient"
+description: "Find the official FireClient downloads for Windows, macOS and Linux, then verify the package before installation."
+group: "Get started"
 order: 2
-seo_title: "Download FireClient (Fire Client) for Windows, macOS and Linux"
-keywords: "download FireClient, FireClient download free, FireClient setup exe, FireClient latest version, FireClient release, FireClient windows download, Fire Client download"
 ---
-The latest release is **<span data-latest>v1.0.10</span>**, published on <span data-latest-date>26 October 2026</span>. Official builds are published on the [Verified FireClient Releases](https://github.com/untitledinfo/verifed-fireclient/releases) page.
+Get the launcher from [fireclient.org/download](https://fireclient.org/download/) or the [official GitHub releases](https://github.com/untitledinfo/verifed-fireclient/releases/latest).
 
-<div id="rel" class="rel"><div class="rel-top"><span class="rel-tag"><span data-latest>v1.0.10</span></span><span>Released <span data-latest-date>26 October 2026</span></span><a href="https://github.com/untitledinfo/verifed-fireclient/releases/latest">View the latest release</a></div></div>
+The latest published release checked on **16 December 2026** is **v2.3.2**, published **14 December 2026**. This site's **2.3.3** label identifies the documentation edition; it does not promise a newer installer is already published.
 
-## Files
+<div id="rel" class="rel"><div class="rel-top"><span class="rel-tag"><span data-latest>v2.3.2</span></span><span>Published <span data-latest-date>14 December 2026</span></span><a href="https://github.com/untitledinfo/verifed-fireclient/releases/latest">Open the current release</a></div></div>
 
-| System | File | Link |
-|---|---|---|
-| Windows 10 / 11, 64-bit | `FireClient-Setup.exe` | [Download](https://github.com/untitledinfo/verifed-fireclient/releases/latest/download/FireClient-Setup.exe) |
-| Windows, no install | `FireClient-portable.zip` | [Download](https://github.com/untitledinfo/verifed-fireclient/releases/latest/download/FireClient-portable.zip) |
-| macOS 12+, Apple Silicon and Intel | `FireClient-macOS-universal.dmg` | [Download](https://github.com/untitledinfo/verifed-fireclient/releases/latest/download/FireClient-macOS-universal.dmg) |
-| Linux x86_64 | `FireClient-Linux-x86_64.AppImage` | [Download](https://github.com/untitledinfo/verifed-fireclient/releases/latest/download/FireClient-Linux-x86_64.AppImage) |
-| Linux, Debian and Ubuntu | `FireClient-Linux-amd64.deb` | [Download](https://github.com/untitledinfo/verifed-fireclient/releases/latest/download/FireClient-Linux-amd64.deb) |
-| Linux, archive | `FireClient-Linux-x86_64.tar.gz` | [Download](https://github.com/untitledinfo/verifed-fireclient/releases/latest/download/FireClient-Linux-x86_64.tar.gz) |
+## Choose your package
 
-> **Note:** The FireClient GitHub README lists macOS and Linux builds. The website's early-access page still shows them as not available. If a link above fails, open the releases page and check which files that release includes.
+| System | Package | Next step |
+| --- | --- | --- |
+| Windows 10 / 11, 64-bit | [FireClient-Setup.exe](https://github.com/untitledinfo/verifed-fireclient/releases/latest/download/FireClient-Setup.exe) | [Install on Windows](installation.md) |
+| Windows, portable | [FireClient-portable.zip](https://github.com/untitledinfo/verifed-fireclient/releases/latest/download/FireClient-portable.zip) | Extract the complete folder before running |
+| macOS, Apple Silicon or Intel | [FireClient-macOS-universal.dmg](https://github.com/untitledinfo/verifed-fireclient/releases/latest/download/FireClient-macOS-universal.dmg) | [Install on macOS](install-macos-linux.md) |
+| Linux, x86_64 | [FireClient-Linux-x86_64.AppImage](https://github.com/untitledinfo/verifed-fireclient/releases/latest/download/FireClient-Linux-x86_64.AppImage) | Make executable, then launch |
+| Debian / Ubuntu, amd64 | [FireClient-Linux-amd64.deb](https://github.com/untitledinfo/verifed-fireclient/releases/latest/download/FireClient-Linux-amd64.deb) | Install with your package manager |
 
-## Before you run it
+These links follow the latest release. If an asset is unavailable, check the release's **Assets** list before choosing another build. Package availability can vary between releases.
 
-- Download only from fireclient.net or the releases page above.
-- The installer is not code-signed yet, so Windows may warn you. See [Is FireClient safe?](safety.md).
-- You can [check the SHA-256 hash](verify-download.md) of your file.
+## Check the download
 
-## Older versions
+1. Match the operating system and CPU architecture.
+2. Compare the file with the release's checksum or `SHA256SUMS.txt` using the [verification guide](verify-download.md).
+3. Review any operating-system warning and the release's verification information before running it.
+4. Continue to [first launch](first-launch.md).
 
-All published versions are listed in the [release notes](release-notes.md). The releases page has every tag.
+A matching hash confirms the file matches the published checksum; it is not a malware guarantee or a substitute for checking its source.
+
+## Earlier releases
+
+Use [all releases](https://github.com/untitledinfo/verifed-fireclient/releases) for previous packages and their notes. Keep the installer and its checksum from the same release.

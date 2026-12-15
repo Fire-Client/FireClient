@@ -1,37 +1,39 @@
 ---
-title: FireClient documentation
-description: "Download FireClient (Fire Client), the free Minecraft launcher and client. Latest v1.0.10 for Windows, macOS and Linux. Install guide, HUD, mods, servers and help."
-group: Get started
+title: "FireClient 2.3.3 documentation"
+description: "Practical guides for installing FireClient, managing Minecraft instances, adding mods and making the launcher your own."
+group: "Get started"
 order: 1
 hero: true
-seo_title: "FireClient Download: Fire Client Free Minecraft Launcher and Docs"
-keywords: "FireClient official, FireClient docs, Fire Client launcher, FireClient Windows, FireClient macOS, FireClient Linux"
 ---
-FireClient (also written Fire Client) is a free Minecraft launcher and in-game client in one install. It handles Java, game versions, mod loaders and updates, then gives you a menu and a HUD once you are in the game.
+From your first launch to a server of your own. Find the steps you need, with real launcher screenshots and a clear path back to your game.
 
-These docs cover the whole thing, from your first install to hosting a server. Pick the path that fits you.
-
-## Start here
+## Choose your next step
 
 <div class="cards">
-<a class="card" href="download.md"><b>Download</b><span>Latest version, files for each system and checksums.</span></a>
-<a class="card" href="installation.md"><b>Install on Windows</b><span>Five steps, plus what to do about the SmartScreen warning.</span></a>
-<a class="card" href="first-launch.md"><b>First launch</b><span>Sign in, or play offline, and open the in-game menu.</span></a>
-<a class="card" href="hud.md"><b>Set up the HUD</b><span>11 elements you can switch on and drag into place.</span></a>
-<a class="card" href="mods.md"><b>Install mods</b><span>Browse Modrinth and install curated packs from the launcher.</span></a>
-<a class="card" href="release-notes.md"><b>Release notes</b><span>Every version with its date, and what changed in 1.1.</span></a>
+<a class="card" href="download.md"><b>Get FireClient</b><span>Choose a package for Windows, macOS or Linux.</span></a>
+<a class="card" href="first-launch.md"><b>Launch your first instance</b><span>Add an account, pick a loader and press Play.</span></a>
+<a class="card" href="mods.md"><b>Build your mod collection</b><span>Find compatible mods and keep them up to date.</span></a>
+<a class="card" href="skins.md"><b>Make it yours</b><span>Explore skins, poses and the cape wardrobe.</span></a>
+<a class="card" href="servers.md"><b>Play together</b><span>Join a server or run a local PaperMC server.</span></a>
+<a class="card" href="troubleshooting.md"><b>Get unstuck</b><span>Start with the symptom and find the next check.</span></a>
 </div>
 
-## What FireClient does
+## One launcher, your whole setup
 
-- **Launcher.** Home, Versions, Worlds, Servers, Host Server, Screenshots, Accounts and Skins pages in one sidebar.
-- **Versions and Java.** Installs Minecraft versions and the Java runtime each one needs. Supports Fabric, Forge and NeoForge.
-- **Mods.** Search Modrinth, drop in your own jar files, and install packs for Performance, Visuals, Utility and PvP.
-- **In game.** A custom title screen, a FireClient menu on <kbd>Right Shift</kbd>, and a HUD with 11 elements.
-- **Your files.** Everything lives in one `.fireclient` folder. Uninstalling leaves worlds and game data alone.
+![FireClient Play workspace with launch controls, game output and security status](assets/screenshots/play.webp)
 
-## Project status
+Keep Minecraft versions, loaders, mods, worlds and settings together. Use **Instances** for separate setups, **Content** for mods and packs, and **Play** to follow launch progress and game output.
 
-FireClient is in early access. The full version is planned for November 2026, and dates can move. See the [roadmap](roadmap.md) for what is planned and what is already built.
+| You want to… | Start here |
+| --- | --- |
+| Keep modpacks separate | [Instances, loaders and Java](versions-profiles.md) |
+| Change the way Minecraft looks | [Resource packs and shaders](resource-packs-shaders.md) |
+| Arrange in-game information | [HUD and in-game menu](hud.md) |
+| Tune memory and diagnose launch issues | [Memory and performance](memory-performance.md) |
+| Connect a server integration | [Badge and presence API](presence-api.md) |
 
-> **Note:** FireClient is independent. It is not affiliated with or endorsed by Mojang or Microsoft. These pages were checked against fireclient.net and the FireClient GitHub repositories on 4 November 2026.
+## About this edition
+
+These are the **FireClient 2.3.3 documentation**. Download availability is tracked separately: the [official releases page](https://github.com/untitledinfo/verifed-fireclient/releases/latest) is the source for published packages and release dates. See [release notes](release-notes.md) for the checked release and this documentation update.
+
+FireClient is an independent project, not affiliated with Mojang Studios or Microsoft. Visit [fireclient.org](https://fireclient.org/) for the product website.
