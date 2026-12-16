@@ -1,31 +1,19 @@
 ---
-title: Roadmap
-description: What FireClient has shipped, what is planned and when the full version is due. Crosshair editor, cosmetics, world backups and more HUD modules.
-group: Reference
-order: 22
+title: "Project direction"
+description: "Find current FireClient features and follow future plans without treating ideas as release promises."
+group: "Reference"
+order: 22.5
 ---
-Planned items are not built. Dates can move.
+## Available workflows
 
-## Live now
+The current product covers Minecraft instances, multiple loaders, Modrinth content, local worlds, server hosting, cosmetics, language preferences and in-game features on compatible mod builds. Start with the [launcher tour](launcher-tour.md) for the working workflows.
 
-Early access, with the launcher and the in-game client for Minecraft 1.21.1:
+## Follow upcoming changes
 
-- Draggable HUD with 11 elements and 3 accent themes
-- Modrinth mod manager and curated packs
-- Worlds library, memory control and local skins
-- Fabric, Forge and NeoForge in the launcher
-- Host Server for local Paper servers
+The [news page](https://fireclient.org/news/) and [official releases](https://github.com/untitledinfo/verifed-fireclient/releases) are the sources for announcements and shipped changes. A feature idea, screenshot or documentation edition does not by itself establish a release date.
 
-## Planned
+Earlier documentation included a November 2026 target. That date is no longer used as a future promise here; check current announcements for any new schedule.
 
-- Crosshair editor and cosmetics
-- More in-game HUD modules and layout options
-- One-click backup and restore for worlds
-- Import profiles from other launchers
-- More Minecraft versions for the in-game client
+## Suggest an improvement
 
-## Full version
-
-Planned for November 2026. The exact date will be announced on the website, in the Discord and in the RSS feed.
-
-Got an idea? Share it in the [Discord](community.md).
+Describe the task you are trying to complete, what happens now and what would help. Include the platform and build when a request depends on a specific version. Use [Support and community](community.md).

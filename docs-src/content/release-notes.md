@@ -1,41 +1,29 @@
 ---
-title: Release notes
-description: FireClient release notes and version history from v1.0.0 to v1.0.10, with dates and the highlights of FireClient 1.1.
-group: Reference
+title: "Release notes and documentation updates"
+description: "Separate the FireClient 2.3.3 documentation refresh from published launcher releases and find the official changelog."
+group: "Reference"
 order: 21
-seo_title: "FireClient Release Notes and Latest Version: v1.0.10 and Older"
-keywords: "FireClient latest version, FireClient changelog, FireClient release notes, FireClient update"
 ---
-The latest release is **<span data-latest>v1.0.10</span>** (<span data-latest-date>26 October 2026</span>).
+## Documentation edition 2.3.3
 
-## FireClient 1.1
+This edition refreshes the documentation's design, product screenshots and task-based guides. It adds a presence API reference and updates links to **fireclient.org**.
 
-Announced on 20 October 2026 on the [news page](https://www.fireclient.net/news/fireclient-1-1-device-scaling-crash-fix-update/):
+The documentation edition is independent of the launcher package version. It does not create a GitHub release, change the executable or publish new installers.
 
-- Adaptive screen scaling, from compact laptops to 4K monitors
-- A built-in Pro Crash Reporter with one-click auto-fix
-- A Potato PC booster for low-end machines
-- A published license and safety facts page
+## Published launcher release
 
-## FireClient 1.0 beta
+The latest GitHub release checked on **16 December 2026** was **[FireClient v2.3.2](https://github.com/untitledinfo/verifed-fireclient/releases/tag/v2.3.2)**, published **14 December 2026**.
 
-The 1.0 beta was announced on the [news page](https://www.fireclient.net/news/fireclient-1-0-beta-available/). The first tag, v1.0.0, was published on 12 October 2026.
+Its published notes cover the Play workspace and Windows Security controls, installed mod updates, 19-language interface, 3D skin poses and cape wardrobe, notifications, and tabbed local server hosting. Read the release itself for the exact changelog, packaged files and verification reports.
 
-## All versions
+## Find a release
 
-| Version | Date |
-|---|---|
-| v1.0.10 (latest, see above for live version) | 26 Oct 2026 |
-| v1.0.9 | 22 Oct 2026 |
-| v1.0.8 | 21 Oct 2026 |
-| v1.0.7 | 20 Oct 2026 |
-| v1.0.5 | 19 Oct 2026 |
-| v1.0.4 | 19 Oct 2026 |
-| v1.0.3 | 19 Oct 2026 |
-| v1.0.2 | 18 Oct 2026 |
-| v1.0.1 | 18 Oct 2026 |
-| v1.0.0 | 12 Oct 2026 |
+| You need | Open |
+| --- | --- |
+| Current installers | [Latest release](https://github.com/untitledinfo/verifed-fireclient/releases/latest) |
+| Earlier builds and their notes | [All releases](https://github.com/untitledinfo/verifed-fireclient/releases) |
+| Product announcements | [FireClient news](https://fireclient.org/news/) |
+| Update instructions | [Updating and uninstalling](updater.md) |
+| Download checks | [Verify a download](verify-download.md) |
 
-> **Note:** The GitHub release pages link to a full changelog comparison for each tag but have no written notes yet. For plain-language notes, read the news posts or ask in the [Discord](community.md).
-
-Each tag is on the [releases page](https://github.com/untitledinfo/verifed-fireclient/releases), including the files and a changelog comparison.
+Use the files and checksums attached to the same release. A documentation version label is not a substitute for the version shown on the release page.

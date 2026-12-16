@@ -1,23 +1,25 @@
 ---
-title: Memory and performance
-description: Set the Java memory budget in FireClient and use the Performance page and optimization mods such as Entity Culling and FerriteCore.
-group: Launcher
+title: "Memory and performance"
+description: "Use FireClient health checks and controlled changes to tune Java memory, mods and graphics settings."
+group: "Launcher"
 order: 13
 ---
-## Memory
+## Start with a baseline
 
-Choose a memory budget in the launcher. It is passed to Java as the max heap and kept inside a safe range. More is not always better. Too much can make garbage collection pauses worse.
+Launch the same world, stand in the same place and compare settings under similar conditions. Change one setting at a time. Results depend on hardware, Minecraft version, mods, shaders and the world itself.
 
-## Performance page
+## Check the setup
 
-The Performance page lists optimization mods such as Entity Culling and FerriteCore. Each one has an on/off switch, so you can test them one at a time.
+Use the **Performance** page to review Java, memory and the available hardware or configuration checks. Resolve an incorrect Java runtime or missing mod dependency before trying to solve the problem by allocating more RAM.
 
-## Potato PC booster
+## Set a memory budget
 
-FireClient 1.1 added a Potato PC booster for low-end machines. See the [release notes](release-notes.md).
+The memory setting controls Java's maximum heap. Leave room for the operating system and other applications. More allocated memory is not automatically better, and large modpacks may need different settings from Vanilla.
 
-## Honest numbers
+Use the recommended requirements of your modpack as a starting point, then observe actual usage and pauses. The launcher's presets are a convenience, not a benchmark guarantee.
 
-No FPS benchmarks have been published for FireClient. Results depend on your PC, so change one thing at a time and compare.
+## Graphics and mods
 
-> **Tip:** Press <kbd>F3</kbd> in game to see FPS and memory use before and after a change.
+Reduce render distance or shader quality first when the GPU is struggling. For optimization mods such as Sodium, Lithium, Entity Culling or FerriteCore, confirm the exact Minecraft version and loader on the project's page before installing.
+
+Use [Content](mods.md) to keep the selected instance's collection manageable. Check FPS and memory in Minecraft's debug screen before and after each change.

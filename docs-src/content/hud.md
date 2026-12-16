@@ -1,40 +1,26 @@
 ---
-title: Set up the HUD
-description: Open the FireClient in-game menu, switch HUD elements on, drag them into place with the HUD editor and change the accent theme in Minecraft 1.21.1.
-group: In game
+title: "HUD and in-game menu"
+description: "Open the FireClient in-game menu and customize the information displayed while playing."
+group: "In game"
 order: 15
 ---
-Press <kbd>Right Shift</kbd> in a Minecraft 1.21.1 Fabric world, or use the **FireClient Menu** button on the title screen.
+The FireClient menu requires a compatible FireClient mod for your Minecraft version and loader. Open its title-screen menu button or press the assigned keybind in a world; the default is **Right Shift**.
 
-## The menu
+## Choose what you see
 
-The menu has Mods, Settings, Keybinds and Mod List tabs. Settings are split into HUD, Features, Theme and About. Profiles named Default, PvP, Builder and Performance let you switch layouts fast, and each module has an Enabled switch.
+The HUD can show information such as FPS, coordinates, ping, direction, memory, clock, keystrokes, armor, active effects and clicks per second. Available modules and labels depend on the installed mod build.
 
-## HUD elements
+Enable only the information you want visible. Open the HUD editor and drag enabled elements into place, keeping chat, inventory and game menus readable.
 
-There are 11:
+## Change the layout
 
-| Element | Shows |
-|---|---|
-| Watermark | The FireClient mark |
-| FPS | Frames per second |
-| Coordinates | Your position |
-| Ping | Latency to the server |
-| Direction | Which way you face |
-| Memory | Memory in use |
-| Clock | The time |
-| Keystrokes | WASD and mouse keys |
-| Armor | Your armor |
-| Effects | Active potion effects |
-| CPS | Clicks per second |
+1. Open the in-game FireClient menu.
+2. Find the HUD settings and enable the desired modules.
+3. Open the editor and reposition those modules.
+4. Return to play and check the layout at your normal GUI scale.
 
-## Arrange the HUD
+## Cosmetics and badges
 
-1. Open the menu.
-2. Switch on the elements you want.
-3. Open the HUD editor and drag each one into place.
-4. Pick one of the three accent themes.
+Compatible Fabric and Forge builds also expose the cape wardrobe. Use [Cosmetics](skins.md) for the skin and cape workflow, and [Badge and presence API](presence-api.md) for multiplayer badge integration.
 
-The sprint toggle is in the same menu. Positions, visibility and the sprint toggle save to [`config/fireclient/client.json`](files-folders.md).
-
-> **Note:** A crosshair editor and cosmetics are planned. They are not built yet.
+If the menu does not open, check the keybind and confirm that the matching mod is installed in the instance you launched. See [Troubleshooting](troubleshooting.md).
